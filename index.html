@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For LEEE 💕</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="config.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Alex+Brush&family=Allura&family=Poppins:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Music Control -->
+    <div class="music-control">
+        <button id="musicToggle" class="music-btn" type="button" aria-label="Play background music" aria-pressed="false">🎵</button>
+        <span id="musicStatus" class="music-status" role="status"></span>
+        <audio id="bgMusic" loop>
+            <source src="assets/blue-melody.wav" type="audio/wav">
+        </audio>
+    </div>
+
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" aria-hidden="true"></div>
+
+    <section id="numberGame" class="intro-game" aria-labelledby="numberTitle">
+        <div class="intro-card number-card">
+            <p class="intro-kicker">A little number game</p>
+            <h1 id="numberTitle">Enter our number</h1>
+            <p>Tap the numbers or use your keyboard.</p>
+            <form id="numberForm">
+                <label class="number-label" for="numberInput">Your number</label>
+                <input id="numberInput" type="text" inputmode="numeric" maxlength="4" autocomplete="off">
+                <div class="number-pad" aria-label="Number pad">
+                    <button type="button" data-digit="1">1</button>
+                    <button type="button" data-digit="2">2</button>
+                    <button type="button" data-digit="3">3</button>
+                    <button type="button" data-digit="4">4</button>
+                    <button type="button" data-digit="5">5</button>
+                    <button type="button" data-digit="6">6</button>
+                    <button type="button" data-digit="7">7</button>
+                    <button type="button" data-digit="8">8</button>
+                    <button type="button" data-digit="9">9</button>
+                    <button type="button" id="numberClear">Clear</button>
+                    <button type="button" data-digit="0">0</button>
+                    <button type="submit">Go</button>
+                </div>
+            </form>
+            <p id="numberFeedback" class="intro-feedback" role="status"></p>
+        </div>
+    </section>
+
+    <section id="introGame" class="intro-game" aria-labelledby="introTitle" hidden>
+        <div class="intro-card">
+            <p class="intro-kicker">A little game for LEEE</p>
+            <h1 id="introTitle">Before we begin</h1>
+            <div id="questionOne">
+                <h2>1. What application do I love the most?</h2>
+                <div class="intro-choices" id="appChoices">
+                    <button type="button">Spotify</button>
+                    <button type="button">Facebook</button>
+                    <button type="button">Instagram</button>
+                    <button type="button">Pinterest</button>
+                </div>
+                <div id="appReveal" class="intro-reveal" hidden>
+                    <p class="right-answer">The right answer is Any application we use to talk together</p>
+                    <button id="nextQuestion" type="button">Next question</button>
+                </div>
+            </div>
+            <div id="questionTwo" hidden>
+                <h2>2. Do you want to be with me?</h2>
+                <div class="answer-arena" id="answerArena">
+                    <button id="answerYes" type="button">Yes</button>
+                    <button id="answerNo" type="button">No</button>
+                </div>
+                <div id="finalReveal" class="intro-reveal" hidden>
+                    <p id="finalMessage" role="status"></p>
+                    <button id="enterPage" type="button">Open your page</button>
+                </div>
+            </div>
+            <p id="introFeedback" class="intro-feedback" role="status"></p>
+        </div>
+    </section>
+
+    <!-- Main Container -->
+    <div class="container" id="lovePage" hidden>
+        <!-- Header -->
+        <header class="header">
+            <h1 class="main-title">For LEEE</h1>
+            <p class="subtitle" id="subtitle">Quety, you light up my world in ways words can't express ✨</p>
+        </header>
+
+        <!-- Character Section -->
+        <section class="characters-section">
+            <div class="character-container">
+                <div class="character" id="partner">
+                    <div class="character-avatar">
+                        <svg viewBox="0 0 100 100" class="character-svg">
+                            <circle cx="50" cy="35" r="20" fill="#B9E3FA" stroke="#69B7E8" stroke-width="2"/>
+                            <path d="M30 60 Q50 45 70 60 Q50 80 30 60" fill="#B9E3FA" stroke="#69B7E8" stroke-width="2"/>
+                            <circle cx="42" cy="32" r="2" fill="#368AC4"/>
+                            <circle cx="58" cy="32" r="2" fill="#368AC4"/>
+                            <path d="M45 40 Q50 45 55 40" stroke="#368AC4" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 id="partnerName">Quety 💕</h3>
+                    <p id="partnerDescription">love of my life and before anyone else</p>
+                </div>
+                
+                <div class="love-heart">
+                    <svg viewBox="0 0 50 50" class="heart-svg">
+                        <path d="M25 45 C25 45, 5 25, 5 15 C5 10, 10 5, 15 5 C20 5, 25 10, 25 15 C25 10, 30 5, 35 5 C40 5, 45 10, 45 15 C45 25, 25 45, 25 45 Z" fill="#69B7E8"/>
+                    </svg>
+                </div>
+
+                <div class="character" id="you">
+                    <div class="character-avatar">
+                        <svg viewBox="0 0 100 100" class="character-svg">
+                            <circle cx="50" cy="35" r="20" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+                            <rect x="35" y="55" width="30" height="25" rx="5" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+                            <circle cx="42" cy="32" r="2" fill="#4682B4"/>
+                            <circle cx="58" cy="32" r="2" fill="#4682B4"/>
+                            <path d="M45 40 Q50 45 55 40" stroke="#4682B4" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 id="yourName">himanshuuuu 💙</h3>
+                    <p id="yourDescription">Forever yours</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Love Section -->
+        <section class="interaction-section">
+            <button id="loveButton" class="love-btn">Click for a surprise 💝</button>
+            <div id="loveNote" class="love-note">
+                <p id="loveNoteText">Quety, you are the sunshine in my darkest days and the stars in my night sky. Every moment with you feels like magic, and I fall in love with you more each day. You're not just my girlfriend, you're my best friend, my soulmate, and my everything. I love you beyond words! 💖</p>
+            </div>
+        </section>
+
+        <!-- Memory Gallery -->
+        <section class="memory-gallery">
+            <h2>Our Beautiful Memories Together 💫</h2>
+            <div class="memories-grid">
+                <div class="memory-card" data-memory="late-night">
+                    <div class="memory-icon">🌙</div>
+                    <h3>Late Night Talks</h3>
+                    <p id="memoryLateNight">Those endless conversations that made us forget about time</p>
+                </div>
+                <div class="memory-card" data-memory="first-meeting">
+                    <div class="memory-icon">💫</div>
+                    <h3>u r my peace</h3>
+                    <p id="memoryFirstMeeting">u r my peace and every moment with u feels like i wanna spend my whole life w u</p>
+                </div>
+                <div class="memory-card" data-memory="care">
+                    <div class="memory-icon">💕</div>
+                    <h3>u can never be replaced</h3>
+                    <p id="memoryCare">u can never be replaced and u hold a position so strong in my life</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Love Meter -->
+        <section class="love-meter-section">
+            <h2>How Much I Love You 💕</h2>
+            <div class="love-meter">
+                <div class="meter-fill"></div>
+                <span class="love-percentage">∞%</span>
+            </div>
+        </section>
+
+        <!-- Kiss Counter Game -->
+        <section class="game-section">
+            <h2>Virtual Kisses 💋</h2>
+            <div class="kiss-counter">
+                <span id="kissCount">0</span>
+                <button id="kissButton" class="kiss-btn">Send a Kiss 💋</button>
+            </div>
+            <div class="kiss-effects"></div>
+        </section>
+
+        <!-- Special Message -->
+        <section class="special-message">
+            <div class="message-container">
+                <h2 id="specialMessageTitle">To My Dearest Quety</h2>
+                <p id="specialMessage1">You came into my life like a beautiful surprise, and now I can't imagine my world without you. Your smile brightens my darkest days, your laugh is my favorite melody, and your love is the greatest gift I've ever received.</p>
+                <p id="specialMessage2">Thank you for being you, for loving me, and for making every day feel like a celebration. I promise to love you, cherish you, and make you smile every single day of our lives together.</p>
+                <div class="signature" id="signature">With all my love, Forever yours 💕</div>
+            </div>
+        </section>
+        <section class="spotify-section" aria-labelledby="spotifyTitle">
+            <h2 id="spotifyTitle">Our Spotify Music 💙</h2>
+            <p>Songs that remind us of each other.</p>
+            <div class="spotify-grid">
+                <div class="spotify-panel">
+                    <h3>Songs We Love</h3>
+                    <div id="songList"></div>
+                    <a href="https://open.spotify.com/search" target="_blank" rel="noopener noreferrer">Find songs on Spotify ↗</a>
+                </div>
+
+            </div>
+            <p id="spotifyStatus" class="spotify-status" role="status"></p>
+        </section>
+        <section class="bouquet-section" aria-labelledby="bouquetTitle">
+            <h2 id="bouquetTitle">A bouquet for you</h2>
+            <p class="bouquet-hint" id="bouquetHint">Drag to rotate the bouquet and discover the back.</p>
+            <canvas id="roseBouquet" tabindex="0" role="img" aria-describedby="bouquetHint" aria-label="A rotatable ribbon-wrapped bouquet of baby-blue, white and pink roses"></canvas>
+            <div id="bouquetControls" class="bouquet-controls" hidden>
+                <button type="button" id="turnBack">Turn to the back</button>
+                <button type="button" id="turnFront">Turn to the front</button>
+            </div>
+            <p id="bouquetStatus" class="bouquet-note" role="status" hidden>I'm sorry for any moment you felt sad, I love you lola</p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="intro.js"></script>
+    <script src="bouquet.js"></script>
+    <script src="bouquet-3d.js"></script>
+</body>
+</html>
